@@ -1,0 +1,28 @@
+/* This file contains global styles */
+
+/*
+  Color Palette
+    #f84c4c - Red
+    #302c4c - Navy
+      #544e7a - Hover Navy
+    #aaa - Medium-Light Grey
+    #f8f4f4 - Lightest Grey
+*/
+
+/* Other Color References:
+    #ffffff - White
+      #e0e0e0 - Medium White
+      #f7f9fb - Darker White
+    #282b28 - Dark Grey
+      #666666 - Medium Grey
+      #444444 - Light Grey
+      #666666 - Hover Light Grey
+    #0077cc - Blue
+      #005fa3 - Hover Blue
+    #e83151 - Red
+*/
+
+body {
+  font-family: "Helvetica", sans-serif;
+  color: #282b28;
+}
